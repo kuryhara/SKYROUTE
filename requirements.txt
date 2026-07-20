@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+plotly
+pydeck
+geopandas
+shapely
+networkx
+osmnx
+folium
+streamlit-folium
+requests
+geopy
+scipy
+scikit-learn
+python-dotenv
